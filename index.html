@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03040c">
+<meta name="description" content="Arcturus is the student app development and hackathon club at Sathyabama. See our projects, join the club or log in.">
+<title>Arcturus | Student app development club</title>
+<link rel="icon" href="assets/arcturus-logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/nav.css">
+<script src="assets/start.js"></script>
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="half t"></div><div class="half b"></div>
+  <div class="grid"></div>
+  <div class="scan"></div>
+  <div class="orb"></div>
+  <div class="core">
+    <svg class="name" viewBox="0 0 900 230">
+      <text class="ghost" x="450" y="200" text-anchor="middle">ARCTURUS</text>
+      <text x="450" y="200" text-anchor="middle">ARCTURUS</text>
+    </svg>
+    <div class="term" id="term"></div>
+  </div>
+  <div class="seam"></div>
+  <div class="corner tl">ARCTURUS // CLUB</div>
+  <div class="corner tr">CHENNAI · IN</div>
+  <div class="corner bl">Tap to skip</div>
+  <div class="corner br" id="pct">000%</div>
+</div>
+
+<canvas id="nebula" aria-hidden="true"></canvas>
+<div class="glow-bg" aria-hidden="true"></div>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<nav class="site-nav" aria-label="Main">
+  <a href="#top" class="site-name" translate="no">ARCTURUS<span>.</span></a>
+  <ul>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#activities">What we do</a></li>
+    <li><a href="#tools">Tools</a></li>
+    
+  </ul>
+  <div class="nav-actions">
+    <button id="motion" class="motion" type="button" aria-label="Pause background motion" hidden>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path class="pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>
+        <path class="play" d="M8 5v14l11-7z"/>
+      </svg>
+    </button>
+    
+    <a href="https://arcturus-club.vercel.app/login" class="nav-button">Log in</a>
+    
+  </div>
+</nav>
+
+<main id="top">
+  <!-- HERO -->
+  <header class="hero">
+    <div>
+      
+      
+      <div class="kicker">✦ Mission log · 2026</div>
+      
+      <h1>
+        <span class="line"><span>Arcturus</span></span>
+        <span class="line"><span class="outline">Club</span></span>
+      </h1>
+      <div class="roles"><span>App development</span><span>Hackathons</span><span>Real projects</span></div>
+      <p class="lead">We're a student club at Sathyabama. We learn app development, build real projects and go to hackathons as a team.</p>
+      <div class="cta">
+        <a href="https://arcturus-club.vercel.app/register" class="btn red">Join the club</a>
+        
+        <a href="#projects" class="btn ghost">See projects</a>
+      </div>
+      
+      
+    </div>
+    <div class="portrait">
+      <div class="logo-wrap">
+        <div class="logo-orbit" aria-hidden="true"><i></i></div>
+        <img src="assets/arcturus-logo.jpeg" alt="Arcturus club logo" width="520" height="520" fetchpriority="high">
+      </div>
+    </div>
+    <div class="horizon" aria-hidden="true"><div class="limb"></div><div class="sunrise"></div></div>
+    <div class="scroll-hint" aria-hidden="true">Scroll ↓</div>
+  </header>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat reveal"><b><span class="count" data-to="37">37</span></b><span>Members</span></div>
+    <div class="stat reveal"><b><span class="count" data-to="6">6</span></b><span>Projects</span></div>
+    <div class="stat reveal"><b><span class="count" data-to="180">180</span><sup>+</sup></b><span>Bus routes mapped</span></div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section class="block" id="projects">
+    <h2 class="title reveal">Projects<em>.</em></h2>
+    <p class="sub reveal">Designed, coded and researched.</p>
+    <div class="grid">
+
+      <article class="proj reveal tilt">
+        <span class="go tgo">Demo</span>
+        <div class="art a-thalir">
+          <div class="tlogo" aria-hidden="true"><img src="assets/thalir-logo.svg" alt="" width="30" height="30"><b>Thalir</b><span lang="ta">தளிர்</span></div>
+          <img class="circle" src="assets/thalir-art.svg" alt="" width="560" height="520" loading="lazy">
+        </div>
+        <div class="body">
+          <h3 translate="no">Thalir</h3>
+          <p>Empowering every child's journey: one place connecting a child's parents, teachers and therapists, with invite-code sharing, in English, Tamil and Hindi.</p>
+          <div class="chips"><i>Next.js</i><i>Supabase</i><i>TypeScript</i><i>Tailwind</i></div>
+          <p class="demo-note" id="thalir-note"><strong>For testing only.</strong> Don't enter real children's information.</p>
+          <div class="proj-links"><a href="https://thalir-3-0.vercel.app/" target="_blank" rel="noopener" aria-describedby="thalir-note">Open Thalir demo</a></div>
+        </div>
+      </article>
+
+      <article class="proj reveal tilt">
+        <span class="go live">● Live</span>
+        <div class="art a-worker"><img src="assets/worker-buddy.svg" alt="" width="112" height="112" loading="lazy"></div>
+        <div class="body">
+          <h3 translate="no">Worker Buddy</h3>
+          <p>Fair pay and safer work for India's daily-wage workers: fair rates shown before a job is accepted, heat alerts, pay slips and voice commands in English, Hindi and Tamil.</p>
+          <div class="chips"><i>JavaScript</i><i>Supabase</i><i>Vercel</i></div>
+          <div class="proj-links">
+            <a href="https://worker-buddy-app.vercel.app/" target="_blank" rel="noopener">Open Worker Buddy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj reveal tilt">
+        <span class="go live">● Live</span>
+        <div class="art a-bus"><div class="seats" id="seats"></div></div>
+        <div class="body">
+          <h3 translate="no">Segro Bus</h3>
+          <p>One student. One bus. One seat. ID-card scanning, live seat counts and smart alternate-bus suggestions for campus transport.</p>
+          <div class="chips"><i>Python Flask</i><i>SQLite</i><i>JS</i><i>ESP32 RFID</i></div>
+          <div class="proj-links"><a href="https://segro-bus.onrender.com" target="_blank" rel="noopener">Open Segro Bus</a></div>
+        </div>
+      </article>
+
+      <article class="proj reveal tilt">
+        <span class="go live">● Live</span>
+        <div class="art a-toxic"><img src="assets/toxic-ascent.png" alt="" width="128" height="128" loading="lazy"></div>
+        <div class="body">
+          <h3 translate="no">Toxic Ascent</h3>
+          <p>Climb level after level and escape the rising toxic floor. Play as a guest, or sign up to join the leaderboard.</p>
+          <div class="chips"><i>Game</i><i>Web App</i><i>Vercel</i></div>
+          <div class="proj-links"><a href="https://rise-or-die-ebon.vercel.app/" target="_blank" rel="noopener">Play Toxic Ascent</a></div>
+        </div>
+      </article>
+
+      <article class="proj reveal tilt">
+        <div class="art a-task">
+          <div class="row done"></div><div class="row"></div><div class="row done"></div><div class="row"></div>
+        </div>
+        <div class="body">
+          <h3 translate="no">TaskFlow</h3>
+          <p>A clean, fast task manager to plan, track and finish work. Built with Antigravity and deployed on Vercel.</p>
+          <div class="chips"><i>Web App</i><i>Vercel</i><i>GitHub</i></div>
+        </div>
+      </article>
+
+      <article class="proj reveal tilt">
+        <span class="go">Research</span>
+        <div class="art a-thesis"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="body">
+          <h3>Algorithmic Immersion</h3>
+          <p>A thesis on how short-form video and digital media shape behaviour and well-being, backed by a student survey.</p>
+          <div class="chips"><i>Research</i><i>Survey</i><i>Data</i></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block" id="about">
+    <div class="about about-wide">
+      <div class="reveal">
+        <h2 class="title">About<br><em>Arcturus.</em></h2>
+        <p>Arcturus is a student club at <strong>Sathyabama Institute of Science and Technology</strong>. We learn app development together, build real projects and go to hackathons as a team. <strong>Segro Bus</strong> started here.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section class="block" id="activities">
+    <h2 class="title reveal">What we <em>do.</em></h2>
+    <p class="sub reveal">Learn it, build it and take it to a hackathon.</p>
+    <div class="list reveal">
+      <div class="row"><span class="n" aria-hidden="true">✦</span><div><h3>App development sessions</h3><small>Learn how to build apps with other students.</small></div></div>
+      <div class="row"><span class="n" aria-hidden="true">✦</span><div><h3>Real projects</h3><small>Turn everyday problems into working software.</small></div></div>
+      <div class="row"><span class="n" aria-hidden="true">✦</span><div><h3>Hackathon team prep</h3><small>Get coaching and go to hackathons as a team.</small></div></div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="block" id="tools">
+    <h2 class="title reveal">Our <em>Arsenal.</em></h2>
+    <p class="sub reveal">Tools behind the projects.</p>
+    <div class="arsenal reveal">
+      <div class="tool"><div><b aria-hidden="true">Py</b><span>Python</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Fl</b><span>Flask</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">JS</b><span>JavaScript</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Ts</b><span>TypeScript</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Nx</b><span>Next.js</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Sb</b><span>Supabase</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Vc</b><span>Vercel</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Gh</b><span>GitHub</span></div></div>
+      <div class="tool"><div><b aria-hidden="true">Es</b><span>ESP32</span></div></div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div>
+      Build <span>✦</span> Ship <span>✦</span> Teach <span>✦</span> Launch <span>✦</span> Build <span>✦</span> Ship <span>✦</span> Teach <span>✦</span> Launch <span>✦</span> Build <span>✦</span> Ship <span>✦</span> Teach <span>✦</span> Launch <span>✦</span> Build <span>✦</span> Ship <span>✦</span> Teach <span>✦</span> Launch <span>✦</span> 
+    </div></div>
+  </section>
+</main>
+
+<footer><a href="https://arcturus-club.vercel.app/">Open the Arcturus site</a><br>© 2026 Arcturus · Sathyabama</footer>
+
+<script src="assets/space.js"></script>
+<script src="assets/forms.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>
